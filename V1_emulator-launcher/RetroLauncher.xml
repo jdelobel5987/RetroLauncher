@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<retroLauncher version="1">
+  <!-- Remplacer les chemins par ceux de l'installation sur le laptop. -->
+  <!-- Les arguments restent vides tant que la CLI exacte n'a pas ete validee. -->
+  <emulator id="fusion" name="Mega Drive / Master System - Kega Fusion"
+    executable="" arguments="" />
+  <emulator id="snes" name="Super Nintendo - Snes9x 1.52 fix4"
+    executable="" arguments="" />
+  <emulator id="vba" name="Game Boy / Game Boy Color / Game Boy Advance - VBA 1.7.2"
+    executable="" arguments="" />
+</retroLauncher>
